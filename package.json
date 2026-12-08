@@ -1,0 +1,24 @@
+{
+  "name": "opifex-stego",
+  "version": "1.0.0",
+  "description": "OPİFEX STEGO - PNG görsellerinin pikselleri içine parola korumalı gizli metin saklayan ve geri çıkaran LSB Steganografi CLI'ı",
+  "main": "opifex_stego.js",
+  "bin": {
+    "opifex-stego": "./opifex_stego.js"
+  },
+  "scripts": {
+    "start": "node opifex_stego.js"
+  },
+  "keywords": [
+    "steganography",
+    "security",
+    "ctf",
+    "png",
+    "crypto",
+    "opifex"
+  ],
+  "author": "jalixreal",
+  "homepage": "https://opifex.com.tr/",
+  "license": "MIT",
+  "type": "commonjs"
+}
